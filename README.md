@@ -2,7 +2,7 @@
 
 A swipe-based mobile-style game feed built for consumer AI trivia & puzzles. Instead of static single-pass prompting, SwipePlay adapts to implicit user behavior in real time (skips, swipe speed, win streaks, likes) and validates every AI-generated card before it reaches the player.
 
-- **Live Demo:** https://snehal34-tech-swipeplay-engine-app-gxguhr.streamlit.app/
+- **Live Demo:** https://swipeplay-engine.streamlit.app/
 
 ## Architecture
 
