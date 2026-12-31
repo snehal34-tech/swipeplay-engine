@@ -1,0 +1,5 @@
+.env
+__pycache__/
+venv/
+user_events.csv
+eval_results.json
